@@ -1,0 +1,2 @@
+Welcome to the Candy-Carousel wiki!
+Today we worked on soldering, basic github and woodworking. These skills will assist us as we progress towards creating a final product. We made a rough sketch of our model and discussed our plan of action.
