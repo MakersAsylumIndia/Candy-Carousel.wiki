@@ -1,0 +1,1 @@
+On day 3, we fully developed our CAD model and started creating a schematic.We explored different dispersal mechanisms which we could utilise in our carousel and watched reference videos on the same. With the help of a mentor, we decided on a servo controlled flap that would drop the candy down into a chute which can easily be accessed by the user.
