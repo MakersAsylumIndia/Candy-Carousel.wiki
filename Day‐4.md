@@ -1,0 +1,1 @@
+On day 4, we 3D printed some parts for our carousel and completed a major chunk of our electronic circuit. We refined the design of our carousel to make it more compact and decided that we will laser cut most of it.
