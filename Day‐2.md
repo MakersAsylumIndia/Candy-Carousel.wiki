@@ -1,0 +1,1 @@
+On day 2, we learned how to use power tools and further utilised laser cutting, to make our own mini stamps. As a team we further refined our product sketch and gathered all of our materials.As a team looked up past projects similar to ours on github and other platforms.
