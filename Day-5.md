@@ -1,0 +1,2 @@
+Today, on Christmas, we tested each electronic component. The servo motor, DS3231 timer, ESP32, and stepper motor all worked fine. However, our SPI 0.96" 7-pin OLED display was not working so we borrowed a 1.3" OLED from the electronics room. Unfortunately, we weren't able to get that working. 
+We also 3D printed the divider part of our project.
